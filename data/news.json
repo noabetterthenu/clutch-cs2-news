@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-11-28T17:33:37.093Z",
+  "updatedAt": "2026-11-28T18:31:12.471Z",
   "items": [
+    {
+      "title": "HLTV Awards: Women's categories paused for upcoming edition",
+      "url": "https://www.hltv.org/news/46075/hltv-awards-womens-categories-paused-for-upcoming-edition",
+      "summary": "Due to a lack of sufficient competition, the two awards will not be presented this year.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Krabeni: &quot;Everyone in the team wants to play so much, the same as FURIA&quot;",
       "url": "https://www.hltv.org/news/46086/krabeni-everyone-in-the-team-wants-to-play-so-much-the-same-as-furia",
@@ -61,13 +68,6 @@
       "title": "Short news: Week 46",
       "url": "https://www.hltv.org/news/46029/short-news-week-46",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 2",
-      "url": "https://www.hltv.org/news/46080/on-the-ground-at-pgl-major-singapore-stage-2",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 1.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
