@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-01T08:03:19.588Z",
+  "updatedAt": "2026-12-01T10:57:47.486Z",
   "items": [
+    {
+      "title": "Short news: Week 47",
+      "url": "https://www.hltv.org/news/46117/short-news-week-47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Sources: OG set to release team",
+      "url": "https://www.hltv.org/news/46122/sources-og-set-to-release-team",
+      "summary": "The European organization is understood to be pausing its CS operations.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Nemiga come back from 0-7 to secure Stage 3 spot over MIBR",
+      "url": "https://www.hltv.org/news/46120/nemiga-come-back-from-0-7-to-secure-stage-3-spot-over-mibr",
+      "summary": "MIBR head home after a fruitless Stage 2, ruing missed opportunities in three close losses.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "sjuush: &quot;We always felt like we had the level of the tier-one teams&quot;",
       "url": "https://www.hltv.org/news/46115/sjuush-we-always-felt-like-we-had-the-level-of-the-tier-one-teams",
@@ -47,27 +68,6 @@
       "title": "FalleN to continue playing after 2026",
       "url": "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026",
       "summary": "The storied Brazilian IGL has cancelled his plans to retire at the end of the year.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "JT: &quot;We have higher aspirations&quot;",
-      "url": "https://www.hltv.org/news/46104/jt-we-have-higher-aspirations",
-      "summary": "Liquid are out in Stage 2 despite some promising Big Events under JT in the lead-up to the Major.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Short news: Week 47",
-      "url": "https://www.hltv.org/news/46117/short-news-week-47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "PGL Major Stage 2 round 5 matchups set",
-      "url": "https://www.hltv.org/news/46114/pgl-major-stage-2-round-5-matchups-set",
-      "summary": "NAVI and The MongolZ will face off in one of the three decider matches on the final day of Stage 2.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
