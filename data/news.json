@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-03T10:59:59.514Z",
+  "updatedAt": "2026-12-03T13:17:14.600Z",
   "items": [
+    {
+      "title": "Short news: Week 47",
+      "url": "https://www.hltv.org/news/46117/short-news-week-47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "m0NESY show not enough as 1win upset Falcons to move into 2-0 pool",
+      "url": "https://www.hltv.org/news/46157/m0nesy-show-not-enough-as-1win-upset-falcons-to-move-into-2-0-pool",
+      "summary": "The Russian team is now one win away from the playoffs.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Legacy beat BB to move into 1-1 pool",
       "url": "https://www.hltv.org/news/46156/legacy-beat-bb-to-move-into-1-1-pool",
@@ -51,23 +65,9 @@
       "tag": "CS2 NEWS"
     },
     {
-      "title": "Short news: Week 47",
-      "url": "https://www.hltv.org/news/46117/short-news-week-47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
       "title": "On the ground at PGL Major Singapore Stage 3",
       "url": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
       "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "NiKo: &quot;The season was a complete waste, so we just want to give it our all for this Major&quot;",
-      "url": "https://www.hltv.org/news/46139/niko-the-season-was-a-complete-waste-so-we-just-want-to-give-it-our-all-for-this-major",
-      "summary": "NiKo wants to end the year on a high amidst reports of karrigan's impending benching.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
