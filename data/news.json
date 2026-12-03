@@ -1,10 +1,31 @@
 {
-  "updatedAt": "2026-12-03T13:17:14.600Z",
+  "updatedAt": "2026-12-03T15:56:17.446Z",
   "items": [
     {
       "title": "Short news: Week 47",
       "url": "https://www.hltv.org/news/46117/short-news-week-47",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "fr3nd leaves Wildcard as loan expires",
+      "url": "https://www.hltv.org/news/46163/fr3nd-leaves-wildcard-as-loan-expires",
+      "summary": "The Polish AWPer is back on PURE's bench following the Major.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "FURIA beat NAVI after 21-2 run to enter 2-0 pool in Singapore",
+      "url": "https://www.hltv.org/news/46162/furia-beat-navi-after-21-2-run-to-enter-2-0-pool-in-singapore",
+      "summary": "FalleN's troops passed their second test at the Major with flying colors.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Vitality win OT twice in 2-0 victory over Astralis to reach 1-1 pool",
+      "url": "https://www.hltv.org/news/46160/vitality-win-ot-twice-in-2-0-victory-over-astralis-to-reach-1-1-pool",
+      "summary": "The apEX-led squad needed just two maps to secure the win, but had to go to extra rounds on both.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -47,27 +68,6 @@
       "title": "paiN bench Tatu",
       "url": "https://www.hltv.org/news/46151/pain-bench-tatu",
       "summary": "paiN have opted to bench the former academy player after only 79 days on the team.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "FalleN on not retiring: &quot;It doesn't change much, because everything we [were doing] was pretending that I wouldn't retire&quot;",
-      "url": "https://www.hltv.org/news/46149/fallen-on-not-retiring-it-doesnt-change-much-because-everything-we-were-doing-was-pretending-that-i-wouldnt-retire",
-      "summary": "The Brazilian veteran says his decision not to retire has had minimal impact on FURIA's approach.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "xfl0ud on SunPayus: &quot;The team is young, he's an unc, but we are finding the middle way&quot;",
-      "url": "https://www.hltv.org/news/46142/xfl0ud-on-sunpayus-the-team-is-young-hes-an-unc-but-we-are-finding-the-middle-way",
-      "summary": "&quot;He gives us a lot, and we give him the space he needs [that] maybe he didn't get in his previous teams,&quot; the Turkish rifler added.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "On the ground at PGL Major Singapore Stage 3",
-      "url": "https://www.hltv.org/news/46135/on-the-ground-at-pgl-major-singapore-stage-3",
-      "summary": "Welcome to the home of our behind the scenes action for Stage 3.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
