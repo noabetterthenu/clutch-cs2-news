@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-07T21:28:22.344Z",
+  "updatedAt": "2026-12-07T22:30:55.113Z",
   "items": [
+    {
+      "title": "Valve releases December VRS",
+      "url": "https://www.hltv.org/news/46206/valve-releases-december-vrs",
+      "summary": "Invites for PGL Lodz will be handed out based on the latest release.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "daps parts ways with NRG",
       "url": "https://www.hltv.org/news/46205/daps-parts-ways-with-nrg",
@@ -61,13 +68,6 @@
       "title": "Europe gains extra Stage 3 invite for Buenos Aires",
       "url": "https://www.hltv.org/news/46201/europe-gains-extra-stage-3-invite-for-buenos-aires",
       "summary": "NIP's triple-overtime victory over Legacy on the decider of their 2-2 match is a costly one for the Americas region.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Media: kyousuke to be benched by Falcons",
-      "url": "https://www.hltv.org/news/46199/media-kyousuke-to-be-benched-by-falcons",
-      "summary": "Falcons' young opener is reportedly set to follow karrigan out the door in 2027.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
