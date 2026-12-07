@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-07T12:31:33.905Z",
+  "updatedAt": "2026-12-07T14:19:48.814Z",
   "items": [
+    {
+      "title": "Short news: Week 47",
+      "url": "https://www.hltv.org/news/46117/short-news-week-47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "sycrone on MOUZ's season: &quot;I give it a 7.5/10&quot;",
       "url": "https://www.hltv.org/news/46202/sycrone-on-mouzs-season-i-give-it-a-75-10",
@@ -40,13 +47,6 @@
       "title": "Europe gains extra Stage 3 invite for Buenos Aires",
       "url": "https://www.hltv.org/news/46201/europe-gains-extra-stage-3-invite-for-buenos-aires",
       "summary": "NIP's triple-overtime victory over Legacy on the decider of their 2-2 match is a costly one for the Americas region.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Short news: Week 47",
-      "url": "https://www.hltv.org/news/46117/short-news-week-47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
