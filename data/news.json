@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T19:56:02.105Z",
+  "updatedAt": "2026-12-08T20:43:53.216Z",
   "items": [
-    {
-      "title": "Media: Legacy turn to luchov as insani alternative",
-      "url": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
-      "summary": "The Brazilian team looks resigned to missing out on signing the MIBR star.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
     {
       "title": "Short news: Week 47",
       "url": "https://www.hltv.org/news/46117/short-news-week-47",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Media: Legacy turn to luchov as insani alternative",
+      "url": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
+      "summary": "The Brazilian team looks resigned to missing out on signing the MIBR star.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
