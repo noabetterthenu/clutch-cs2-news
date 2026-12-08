@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-08T09:42:38.622Z",
+  "updatedAt": "2026-12-08T10:49:29.024Z",
   "items": [
+    {
+      "title": "Short news: Week 47",
+      "url": "https://www.hltv.org/news/46117/short-news-week-47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Valve releases December VRS",
       "url": "https://www.hltv.org/news/46206/valve-releases-december-vrs",
@@ -19,13 +26,6 @@
       "title": "Xizt on Krimbo: &quot;He's been a leader for us since day one&quot;",
       "url": "https://www.hltv.org/news/46193/xizt-on-krimbo-hes-been-a-leader-for-us-since-day-one",
       "summary": "&quot;I kind of always knew that on paper, in game, it's going to work really well position-wise and role-wise,&quot; the Swedish tactician added.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Short news: Week 47",
-      "url": "https://www.hltv.org/news/46117/short-news-week-47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
