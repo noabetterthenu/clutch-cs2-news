@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-09T20:02:33.105Z",
+  "updatedAt": "2026-12-09T21:32:25.376Z",
   "items": [
     {
       "title": "Short news: Week 47",
       "url": "https://www.hltv.org/news/46117/short-news-week-47",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "dumau on missing playoffs: &quot;It was a very big deal personally; it's like the second step to be a Major champion. But I believe one day I will make it&quot;",
+      "url": "https://www.hltv.org/news/46194/dumau-on-missing-playoffs-it-was-a-very-big-deal-personally-its-like-the-second-step-to-be-a-major-champion-but-i-believe-one-day-i-will-make-it",
+      "summary": "dumau spoke at length about Legacy's exit from the Major and their season overall.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -61,13 +68,6 @@
       "title": "FUT players are on 3/4 of lineups for Singapore Playoffs Fantasy",
       "url": "https://www.hltv.org/news/46210/fut-players-are-on-3-4-of-lineups-for-singapore-playoffs-fantasy",
       "summary": "dem0n is the most popular player in Playoffs Fantasy.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Media: Legacy turn to luchov as insani alternative",
-      "url": "https://www.hltv.org/news/46208/media-legacy-turn-to-luchov-as-insani-alternative",
-      "summary": "The Brazilian team looks resigned to missing out on signing the MIBR star.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
