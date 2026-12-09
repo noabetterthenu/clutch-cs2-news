@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-09T13:14:45.659Z",
+  "updatedAt": "2026-12-09T15:12:11.954Z",
   "items": [
+    {
+      "title": "Alliance bench roster*",
+      "url": "https://www.hltv.org/news/46211/alliance-bench-roster",
+      "summary": "The organization say that they &quot;remain committed&quot; to CS2, and intend to retain its core.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Relog to run back-to-back 32-team $150k LANs in Belgrade ahead of Buenos Aires invites",
       "url": "https://www.hltv.org/news/46215/relog-to-run-back-to-back-32-team-150k-lans-in-belgrade-ahead-of-buenos-aires-invites",
@@ -26,13 +33,6 @@
       "title": "ESL Pro League S25 moved to Stockholm",
       "url": "https://www.hltv.org/news/46213/esl-pro-league-s25-moved-to-stockholm",
       "summary": "Geopolitical concerns in Saudi Arabia have caused Pro League to relocate.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Media: Alliance to bench roster",
-      "url": "https://www.hltv.org/news/46211/media-alliance-to-bench-roster",
-      "summary": "A report indicates that the loss of a key sponsor will spell the end of Alliance's CS team.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
