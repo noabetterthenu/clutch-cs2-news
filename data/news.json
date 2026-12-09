@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-09T18:36:21.503Z",
+  "updatedAt": "2026-12-09T20:02:33.105Z",
   "items": [
+    {
+      "title": "Short news: Week 47",
+      "url": "https://www.hltv.org/news/46117/short-news-week-47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Inner Circle reinstate jR as head coach",
       "url": "https://www.hltv.org/news/46218/inner-circle-reinstate-jr-as-head-coach",
@@ -40,13 +47,6 @@
       "title": "HEROIC among teams to attend DraculaN S8",
       "url": "https://www.hltv.org/news/46214/heroic-among-teams-to-attend-draculan-s8",
       "summary": "Three top 30 teams will head to Bucharest for one more LAN before Christmas.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Short news: Week 47",
-      "url": "https://www.hltv.org/news/46117/short-news-week-47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
