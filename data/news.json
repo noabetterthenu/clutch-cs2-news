@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-10T09:35:11.403Z",
+  "updatedAt": "2026-12-10T11:28:54.179Z",
   "items": [
+    {
+      "title": "G2 beat NIP to reach semi-finals in Singapore",
+      "url": "https://www.hltv.org/news/46221/g2-beat-nip-to-reach-semi-finals-in-singapore",
+      "summary": "The Samurai picked up a two-map win to reach their first Major semi-finals since Shanghai.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Short news: Week 47",
+      "url": "https://www.hltv.org/news/46117/short-news-week-47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Live updates from PGL Major Singapore quarter-finals",
       "url": "https://www.hltv.org/news/46220/live-updates-from-pgl-major-singapore-quarter-finals",
@@ -12,13 +26,6 @@
       "title": "On the ground at PGL Major Singapore playoffs",
       "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
       "summary": "Welcome to the home of our behind-the-scenes action for the playoffs in Singapore.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Short news: Week 47",
-      "url": "https://www.hltv.org/news/46117/short-news-week-47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -61,13 +68,6 @@
       "title": "Relog to run back-to-back 32-team $150k LANs in Belgrade ahead of Buenos Aires invites",
       "url": "https://www.hltv.org/news/46215/relog-to-run-back-to-back-32-team-150k-lans-in-belgrade-ahead-of-buenos-aires-invites",
       "summary": "1xBet VRS DAST and VRS DAST_2 will give out $300,003 from March 31 to April 5, 2027.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "HEROIC among teams to attend DraculaN S8",
-      "url": "https://www.hltv.org/news/46214/heroic-among-teams-to-attend-draculan-s8",
-      "summary": "Three top 30 teams will head to Bucharest for one more LAN before Christmas.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
