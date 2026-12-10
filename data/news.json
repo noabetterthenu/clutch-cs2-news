@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-10T21:02:04.137Z",
+  "updatedAt": "2026-12-10T22:43:46.496Z",
   "items": [
+    {
+      "title": "Short news: Week 47",
+      "url": "https://www.hltv.org/news/46117/short-news-week-47",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Aleksib: &quot;I feel happy for makazze, I know it's slightly personal and I think the NAVI Junior guys feel it as well&quot;",
       "url": "https://www.hltv.org/news/46226/aleksib-i-feel-happy-for-makazze-i-know-its-slightly-personal-and-i-think-the-navi-junior-guys-feel-it-as-well",
@@ -47,13 +54,6 @@
       "title": "G2 beat NIP to reach semi-finals in Singapore",
       "url": "https://www.hltv.org/news/46221/g2-beat-nip-to-reach-semi-finals-in-singapore",
       "summary": "The Samurai picked up a two-map win to reach their first Major semi-finals since Shanghai.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Short news: Week 47",
-      "url": "https://www.hltv.org/news/46117/short-news-week-47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
