@@ -1,10 +1,45 @@
 {
-  "updatedAt": "2026-12-11T11:52:41.809Z",
+  "updatedAt": "2026-12-12T04:53:07.768Z",
   "items": [
     {
-      "title": "1win stun Vitality to reach Singapore Major semi-finals",
-      "url": "https://www.hltv.org/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals",
-      "summary": "The Russian team's impressive run continues as they claim another big scalp in Singapore.",
+      "title": "YEKINDAR: &quot;I feel like today everybody was nervous on the server&quot;",
+      "url": "https://www.hltv.org/news/46233/yekindar-i-feel-like-today-everybody-was-nervous-on-the-server",
+      "summary": "FURIA came out on top against Spirit in an exhausting three-map series. &quot;After five days break, coming in and playing quarter-finals of the Major against such a strong opponent is definitely challenging,&quot; the Latvian added.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "magixx: &quot;It's a difficult period of time; we are just not playing well enough&quot;",
+      "url": "https://www.hltv.org/news/46232/magixx-its-a-difficult-period-of-time-we-are-just-not-playing-well-enough",
+      "summary": "Spirit's in-game leader spoke about what went wrong in the loss that ended his team's run at the Major.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "groove: &quot;I don't know of a single team objectively comparable to Vitality, so beating them is really a special kind of reward&quot;",
+      "url": "https://www.hltv.org/news/46228/groove-i-dont-know-of-a-single-team-objectively-comparable-to-vitality-so-beating-them-is-really-a-special-kind-of-reward",
+      "summary": "The Russian coach couldn't hide his pride after the victory.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "mezii: &quot;The way we lost the last couple tournaments is not on the IGL or just one guy&quot;",
+      "url": "https://www.hltv.org/news/46229/mezii-the-way-we-lost-the-last-couple-tournaments-is-not-on-the-igl-or-just-one-guy",
+      "summary": "The Brit credited 1win for their play and changing up their game, which he says Vitality failed to adapt to.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "FURIA overcome Spirit to make Major semi-finals",
+      "url": "https://www.hltv.org/news/46231/furia-overcome-spirit-to-make-major-semi-finals",
+      "summary": "FURIA took full advantage of a 0.57-rated performance by donk on the final map.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Rio de Janeiro to host IEM Brazil 2027",
+      "url": "https://www.hltv.org/news/46230/rio-de-janeiro-to-host-iem-brazil-2027",
+      "summary": "The Farmasi Arena will once again open its doors for the playoffs.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -12,6 +47,13 @@
       "title": "Short news: Week 47",
       "url": "https://www.hltv.org/news/46117/short-news-week-47",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "1win stun Vitality to reach Singapore Major semi-finals",
+      "url": "https://www.hltv.org/news/46227/1win-stun-vitality-to-reach-singapore-major-semi-finals",
+      "summary": "The Russian team's impressive run continues as they claim another big scalp in Singapore.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -26,48 +68,6 @@
       "title": "On the ground at PGL Major Singapore playoffs",
       "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
       "summary": "Welcome to the home of our behind-the-scenes action for the playoffs in Singapore.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "NertZ: &quot;I think it's just easier for us because there is no pressure on us after a terrible season&quot;",
-      "url": "https://www.hltv.org/news/46223/nertz-i-think-its-just-easier-for-us-because-there-is-no-pressure-on-us-after-a-terrible-season",
-      "summary": "The Israeli rifler is relishing the chance of a surprise Major run.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "xKacpersky: &quot;I didn't shoot the best, maybe because of stage, maybe just an off day&quot;",
-      "url": "https://www.hltv.org/news/46224/xkacpersky-i-didnt-shoot-the-best-maybe-because-of-stage-maybe-just-an-off-day",
-      "summary": "NIP's Cinderella run from Stage 1 came to an end after nerves got the better of them and comms became shaky on stage.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Live updates from PGL Major Singapore quarter-finals",
-      "url": "https://www.hltv.org/news/46220/live-updates-from-pgl-major-singapore-quarter-finals",
-      "summary": "The Singapore Indoor Stadium will open its doors to the remaining eight teams at the Major.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "NAVI defeat FUT 2-0 to reach semis in Singapore",
-      "url": "https://www.hltv.org/news/46225/navi-defeat-fut-2-0-to-reach-semis-in-singapore",
-      "summary": "Slow starts on either map condemned FUT as NAVI came out on top despite losing big leads.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "BLAST relocates Rio de Janeiro Open to Malta",
-      "url": "https://www.hltv.org/news/46222/blast-relocates-rio-de-janeiro-open-to-malta",
-      "summary": "The TO cited legislative and planning considerations as the reason to move the event to the Mediterranean island.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "G2 beat NIP to reach semi-finals in Singapore",
-      "url": "https://www.hltv.org/news/46221/g2-beat-nip-to-reach-semi-finals-in-singapore",
-      "summary": "The Samurai picked up a two-map win to reach their first Major semi-finals since Shanghai.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
