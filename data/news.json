@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-14T00:21:38.447Z",
+  "updatedAt": "2026-12-14T14:39:10.893Z",
   "items": [
+    {
+      "title": "fnatic comes under new ownership",
+      "url": "https://www.hltv.org/news/46253/fnatic-comes-under-new-ownership",
+      "summary": "A group including fnatic founder Sam Mathews has acquired the brand.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "On the ground at PGL Major Singapore playoffs",
       "url": "https://www.hltv.org/news/46219/on-the-ground-at-pgl-major-singapore-playoffs",
@@ -61,13 +68,6 @@
       "title": "FURIA crowned PGL Major Singapore champions with 3-1 victory over NAVI",
       "url": "https://www.hltv.org/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi",
       "summary": "A competitive Inferno provided the only spark in an otherwise one-sided grand final dominated by FURIA.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Short news: Week 47",
-      "url": "https://www.hltv.org/news/46117/short-news-week-47",
-      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
