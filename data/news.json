@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-14T14:39:10.893Z",
+  "updatedAt": "2026-12-15T11:47:12.116Z",
   "items": [
+    {
+      "title": "New player comparison page goes live",
+      "url": "https://www.hltv.org/news/46257/new-player-comparison-page-goes-live",
+      "summary": "The compare page has received an overhaul in line with the new advanced tab on player profiles.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Short news: Week 48",
+      "url": "https://www.hltv.org/news/46254/short-news-week-48",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Sources: Astralis close in on Dawy and Anlelele",
+      "url": "https://www.hltv.org/news/46256/sources-astralis-close-in-on-dawy-and-anlelele",
+      "summary": "The Danish organization will undergo two changes amid Staehr's imminent departure.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Sources: Luminosity in advanced talks with REZ",
+      "url": "https://www.hltv.org/news/46255/sources-luminosity-in-advanced-talks-with-rez",
+      "summary": "The Swedish rifler looks set to leave GamerLegion after almost two years.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "fnatic comes under new ownership",
       "url": "https://www.hltv.org/news/46253/fnatic-comes-under-new-ownership",
@@ -40,34 +68,6 @@
       "title": "raalz to retire at end of season",
       "url": "https://www.hltv.org/news/46249/raalz-to-retire-at-end-of-season",
       "summary": "The Danish veteran is hanging up the mouse after competing in three iterations of the game.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "PGL Major Singapore grand final as it happened",
-      "url": "https://www.hltv.org/news/46240/pgl-major-singapore-grand-final-as-it-happened",
-      "summary": "FURIA seek to clinch a fairytale end to the season, while NAVI aim to cap off a remarkable resurgence.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Earlier April 5 VRS cutoff set for FiReMajor",
-      "url": "https://www.hltv.org/news/46245/earlier-april-5-vrs-cutoff-set-for-firemajor",
-      "summary": "Invites will go out nearly eight weeks before the Major, as was usual before PGL Singapore.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "molodoy claims PGL Major Singapore MVP medal",
-      "url": "https://www.hltv.org/news/46244/molodoy-claims-pgl-major-singapore-mvp-medal",
-      "summary": "2025's Rookie of the Year has ended 2026 with a bang.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "FURIA crowned PGL Major Singapore champions with 3-1 victory over NAVI",
-      "url": "https://www.hltv.org/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi",
-      "summary": "A competitive Inferno provided the only spark in an otherwise one-sided grand final dominated by FURIA.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
