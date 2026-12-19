@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-19T00:51:22.358Z",
+  "updatedAt": "2026-12-19T11:16:22.971Z",
   "items": [
+    {
+      "title": "HLTV Awards 2026 panel: Who votes and how it works",
+      "url": "https://www.hltv.org/news/46258/hltv-awards-2026-panel-who-votes-and-how-it-works",
+      "summary": "Thirty-five experts have been assembled to decide on seven awards.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Media: Wildcard bench team amid contract renegotiation",
       "url": "https://www.hltv.org/news/46284/media-wildcard-bench-team-amid-contract-renegotiation",
@@ -61,13 +68,6 @@
       "title": "Sources: Legacy set to unveil HUASOPEEK",
       "url": "https://www.hltv.org/news/46277/sources-legacy-set-to-unveil-huasopeek",
       "summary": "The XSE Pro League Guangzhou MVP is about to join the Americas' No.2 team.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "OG CS' legal entity files for bankruptcy",
-      "url": "https://www.hltv.org/news/46276/og-cs-legal-entity-files-for-bankruptcy",
-      "summary": "The organization's time in the game appears to be coming to an end.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
