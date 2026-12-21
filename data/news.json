@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-21T06:40:59.159Z",
+  "updatedAt": "2026-12-21T16:28:42.221Z",
   "items": [
+    {
+      "title": "HooXi departs Astralis",
+      "url": "https://www.hltv.org/news/46295/hooxi-departs-astralis",
+      "summary": "After two months on Astralis' bench, HooXi is now a free agent.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "HEROIC win DraculaN Season 8",
+      "url": "https://www.hltv.org/news/46294/heroic-win-draculan-season-8",
+      "summary": "HEROIC have picked up their first trophy with Snappi at the helm to end their year with a bang.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "FISSURE Playground 5 to take place in China; four 2029 events unveiled",
       "url": "https://www.hltv.org/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled",
@@ -54,20 +68,6 @@
       "title": "HLTV Awards: 2026 panel vote nominees revealed",
       "url": "https://www.hltv.org/news/46285/hltv-awards-2026-panel-vote-nominees-revealed",
       "summary": "2026's nominees for Opener, Closer, IGL, AWPer, Support, Coach and Highlight of the Year have been announced.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "DENDELE set to bench maxxkor",
-      "url": "https://www.hltv.org/news/46287/dendele-set-to-bench-maxxkor",
-      "summary": "The Brazilian team is in the market for a new AWPer.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Media: MIBR target Nikodeon",
-      "url": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
-      "summary": "The Brazilian organization has identified a potential replacement for insani.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
