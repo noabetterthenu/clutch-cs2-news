@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-22T18:33:17.016Z",
+  "updatedAt": "2026-12-22T23:37:51.684Z",
   "items": [
+    {
+      "title": "Short news: Week 49",
+      "url": "https://www.hltv.org/news/46302/short-news-week-49",
+      "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Media: n1ssim set for paiN return",
+      "url": "https://www.hltv.org/news/46301/media-n1ssim-set-for-pain-return",
+      "summary": "The 25-year-old is set to depart Legacy after two years.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
     {
       "title": "Media: 9z to complete roster with ivz",
       "url": "https://www.hltv.org/news/46299/media-9z-to-complete-roster-with-ivz",
@@ -54,20 +68,6 @@
       "title": "HooXi departs Astralis",
       "url": "https://www.hltv.org/news/46295/hooxi-departs-astralis",
       "summary": "After two months on Astralis' bench, HooXi is now a free agent.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "HEROIC win DraculaN Season 8",
-      "url": "https://www.hltv.org/news/46294/heroic-win-draculan-season-8",
-      "summary": "HEROIC have picked up their first trophy with Snappi at the helm to end their year with a bang.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "FISSURE Playground 5 to take place in China; four 2029 events unveiled",
-      "url": "https://www.hltv.org/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled",
-      "summary": "The tournament organizer has also changed the dates for one of its 2028 events.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
