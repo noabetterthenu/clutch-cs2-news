@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:01:53.517Z",
+  "updatedAt": "2026-12-26T19:31:32.389Z",
   "items": [
     {
       "title": "Short news: Week 49",
@@ -9,16 +9,23 @@
       "tag": "CS2 NEWS"
     },
     {
-      "title": "Top 20 players of 2026: xertioN (18)",
-      "url": "https://www.hltv.org/news/46313/top-20-players-of-2026-xertion-18",
-      "summary": "Taking on the mantle of in-game leader did little to disrupt xertioN's individual consistency, as the Israeli rifler secures his third consecutive HLTV Top 20 appearance, brought to you by 1xBet, SkinClub and ATK Gear.",
+      "title": "Top 20 players of 2026: latto (17)",
+      "url": "https://www.hltv.org/news/46315/top-20-players-of-2026-latto-17",
+      "summary": "Elite performances against top opposition and a quartet of event awards see latto break into the HLTV Top 20 for the very first time. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
     {
       "title": "Top 20 players of 2026: Introduction",
       "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
-      "summary": "The countdown of the top 20 players of the year is underway.",
+      "summary": "The countdown of the top 20 players of the year is underway. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Top 20 players of 2026: xertioN (18)",
+      "url": "https://www.hltv.org/news/46313/top-20-players-of-2026-xertion-18",
+      "summary": "Taking on the mantle of in-game leader did little to disrupt xertioN's individual consistency, as the Israeli rifler secures his third consecutive HLTV Top 20 appearance, brought to you by 1xBet, SkinClub and ATK Gear.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -61,13 +68,6 @@
       "title": "TYLOO bench Jee",
       "url": "https://www.hltv.org/news/46307/tyloo-bench-jee",
       "summary": "The Chinese side makes another off-season move with the benching of its AWPer.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "StarLadder announce StarSeries 21 in China",
-      "url": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china",
-      "summary": "The tournament organizer also announced two events for 2028.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
