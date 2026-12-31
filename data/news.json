@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-30T19:47:40.410Z",
+  "updatedAt": "2026-12-31T00:46:14.143Z",
   "items": [
     {
       "title": "Short news: Week 50",
       "url": "https://www.hltv.org/news/46325/short-news-week-50",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "B8 bench alex666",
+      "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
+      "summary": "The team's captain is out of the roster after taking over leadership duties last year.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -61,13 +68,6 @@
       "title": "Short news: Week 49",
       "url": "https://www.hltv.org/news/46302/short-news-week-49",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "HLTV Prospects spotlight: syph0",
-      "url": "https://www.hltv.org/news/46317/hltv-prospects-spotlight-syph0",
-      "summary": "The top prospect in our ranking got the call-up after a breakout season on loan to Nemiga and will start for Spirit in the new year.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
