@@ -1,10 +1,45 @@
 {
-  "updatedAt": "2027-01-01T09:58:20.203Z",
+  "updatedAt": "2027-01-01T23:14:42.935Z",
   "items": [
     {
       "title": "Short news: Week 50",
       "url": "https://www.hltv.org/news/46325/short-news-week-50",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "splawik departs Wildcard",
+      "url": "https://www.hltv.org/news/46342/splawik-departs-wildcard",
+      "summary": "Wildcard's coach enters free agency amidst uncertainty regarding the roster's future.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Top 20 players of 2026: b1t (11)",
+      "url": "https://www.hltv.org/news/46341/top-20-players-of-2026-b1t-11",
+      "summary": "The Ukrainian rifler makes the Top 20 Players of the Year ranking for the fifth time in his career after a year of incredible event-to-event consistency. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Top 20 players of 2026: Introduction",
+      "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction",
+      "summary": "The countdown of the top 20 players of the year is underway. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "JBOEN returns to BIG to replace gr1ks*",
+      "url": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
+      "summary": "The Dane has been promoted to the main roster after a successful stint at FaZe.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "fear renews deal at fnatic",
+      "url": "https://www.hltv.org/news/46339/fear-renews-deal-at-fnatic",
+      "summary": "The new ownership have moved swiftly to secure their skipper's future.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -33,41 +68,6 @@
       "title": "dexter announces retirement",
       "url": "https://www.hltv.org/news/46335/dexter-announces-retirement",
       "summary": "The Australian has decided to hang up his mouse and keyboard heading into 2027.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "TYLOO confirm z4KR signing",
-      "url": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
-      "summary": "The Chinese AWPer embarks on a new challenge after over seven years with Lynn Vision.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "B8 bench alex666",
-      "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
-      "summary": "The team's captain is out of the roster after taking over leadership duties last year.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "Top 20 players of 2026: makazze (13)",
-      "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13",
-      "summary": "The Kosovan player makes his first incursion into the Top 20 Players of the Year ranking after maintaining a superb floor and hitting extraordinary peaks in his first full year at tier one. The list is brought to you by 1xBet, SkinClub and ATK Gear.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "n1ssim returns to paiN as IGL as biguzera takes up AWP",
-      "url": "https://www.hltv.org/news/46331/n1ssim-returns-to-pain-as-igl-as-biguzera-takes-up-awp",
-      "summary": "The Brazilian roster's overhaul continues heading into the new season.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "GamerLegion bid REZ farewell",
-      "url": "https://www.hltv.org/news/46330/gamerlegion-bid-rez-farewell",
-      "summary": "The Swede is rumored to be heading to Luminosity.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
