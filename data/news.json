@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2027-01-01T23:14:42.935Z",
+  "updatedAt": "2027-01-02T10:59:27.408Z",
   "items": [
     {
       "title": "Short news: Week 50",
       "url": "https://www.hltv.org/news/46325/short-news-week-50",
       "summary": "Catch up with more Counter-Strike news in bite-sized pieces.",
+      "source": "HLTV",
+      "tag": "CS2 NEWS"
+    },
+    {
+      "title": "Luminosity bench AZUWU",
+      "url": "https://www.hltv.org/news/46343/luminosity-bench-azuwu",
+      "summary": "The British rifler moves to inactivity ahead of the 2027 season.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     },
@@ -61,13 +68,6 @@
       "title": "Lynn Vision cease operations",
       "url": "https://www.hltv.org/news/46336/lynn-vision-cease-operations",
       "summary": "The Chinese team is expected to keep competing under a different name and make an international pivot.",
-      "source": "HLTV",
-      "tag": "CS2 NEWS"
-    },
-    {
-      "title": "dexter announces retirement",
-      "url": "https://www.hltv.org/news/46335/dexter-announces-retirement",
-      "summary": "The Australian has decided to hang up his mouse and keyboard heading into 2027.",
       "source": "HLTV",
       "tag": "CS2 NEWS"
     }
